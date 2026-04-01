@@ -8,12 +8,12 @@ export default function Footer(){
     ]
     return(
         <footer className="text-center py-4 border-t">
-            <h3 className="text-sm">@ {new Date().getFullYear()} Arif Kurnia</h3>
             <ul className="flex justify-center gap-5">
                 {sosmed.map((item, index) => (
                     <li key={index}> <a href={item.href} target="_blank" rel="noopener noreferrer" className="text-sm font-bold text-blue-600 hover:underline">  {item.label}</a></li>
                 ))}
             </ul>
+            <h5 className="text-sm">@ {new Date().getFullYear()} Arif Kurnia</h5>
         </footer>
     )
 }
